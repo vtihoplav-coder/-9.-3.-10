@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\Users\AdminTMP\Downloads\custom_io_graph_vs_fixed\custom_io_graph_vs_fixed\bin\Debug\FunctionGraphIO.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>C:\Users\AdminTMP\Downloads\custom_io_graph_vs_fixed\custom_io_graph_vs_fixed\FunctionGraphIO\functions_data.txt</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>
